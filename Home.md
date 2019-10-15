@@ -5,7 +5,7 @@ You will find here documentation about parts of this Solution as well as some ha
 
 Table of Content:
 1. Angular (full frontend webframework)
-2. ASP.Net Core 2.2
+2. ASP.Net Core
 2.1 Entity Framework Core
 2.2 SignalR Core
 3. Docker
